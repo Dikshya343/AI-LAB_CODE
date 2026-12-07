@@ -1,6 +1,6 @@
 import  requests
 response = requests.get("https://api.github.com")
-print(response)
+print(response,response.status_code)
 print(response.json())
 
 jsonresponse = response.json()
